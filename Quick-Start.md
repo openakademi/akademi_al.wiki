@@ -1,5 +1,3 @@
-Quick Start
-
 The objectives behind this project is to build a Learning Management System (LMS) Mobile application, to be highly testable, scalable both vertically and horizontally, as the main objective is to handle up to 400.000 users in education system (students, teachers, parents), loosely coupled, and easily maintainable.
 
 This guide is intended for those who want to get a version of Akademi Al running as quickly as possible (e.g. for a development environment). 
