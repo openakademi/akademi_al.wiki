@@ -172,15 +172,3 @@ We welcome and encourage all pull requests. It usually will take me within 24-48
 Troubleshooting
 
 If you run into a bug, please open an issue in the [issue tracker](https://github.com/openakademi/akademi_al/issues)
-
-
-
-
-GNU GENERAL PUBLIC LICENSE
-
-Copyright © <2022> <Akademi.al>
-
-This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, version 3.
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
-
-For more check https://www.gnu.org/licenses/.
