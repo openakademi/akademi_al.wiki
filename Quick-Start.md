@@ -42,7 +42,7 @@ As the following instructions show, you can use a package manager to easily inst
 
 Note: The Flutter SDK includes the full Dart SDK, and has Dart’s [dart](https://dart.dev/tools/dart-tool) command-line interface in its bin folder.
 
-## Windows
+### Windows
 
 You can install the Dart SDK using [Chocolatey](https://chocolatey.org/).
 
@@ -50,7 +50,7 @@ To install the Dart SDK:
 
     C:\> choco install dart-sdk
 
-## MacOS
+### MacOS
 
 [Install Homebrew,](https://brew.sh/) and then run the following commands:
 
