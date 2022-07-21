@@ -2,21 +2,21 @@ The objectives behind this project is to build a Learning Management System (LMS
 
 This guide is intended for those who want to get a version of Akademi Al running as quickly as possible (e.g. for a development environment). 
 
-Setup
+# Setup
 
-Getting the code
+## Getting the code
 
 You can get a copy of Akademi Al using Git.
 
-Using Git
+### Using Git
 
 If you don’t already have [Git.](http://git-scm.com/)
 
-Windows
+### Windows
 
 Download the last version of Git and choose the 64/32 bit version. After the file is downloaded, install it in the system. Once installed, select Launch the Git Bash, then click on finish. The Git Bash is now launched.
 
-Debian/Ubuntu
+### Debian/Ubuntu
 
 You can install it  on Debian/Ubuntu by running
 
@@ -27,22 +27,22 @@ Once you have a copy of Git installed on your system, getting the lastest source
 
     $ git clone https://github.com/openakademi/akademi_al.git
 
-Application root
+## Application root
 
 Wherever you check out the code to, we’re going to call that your application root. The application root is the folder that has folders such as android, assets, and lib. For the purposes of this tutorial, we’ll assume your application root is /home/user/akademi_al.
 
 
-Dependency Installation
+# Dependency Installation
 
 This application is built with Flutter. For this we need to have Dart SDK and Flutter SDK installed on our computer.
 
-Installing the Dart SDK
+## Installing the Dart SDK
 
 As the following instructions show, you can use a package manager to easily install and update a stable channel Dart SDK. Alternatively, you can [build the SDK from source](https://github.com/dart-lang/sdk/wiki/Building), grab a [Dart Docker image](https://hub.docker.com/_/dart), or install from [any release channel](https://dart.dev/get-dart#release-channels) by [downloading the SDK as zip file](https://dart.dev/get-dart/archive).
 
 Note: The Flutter SDK includes the full Dart SDK, and has Dart’s [dart](https://dart.dev/tools/dart-tool) command-line interface in its bin folder.
 
-Windows
+## Windows
 
 You can install the Dart SDK using [Chocolatey](https://chocolatey.org/).
 
@@ -50,7 +50,7 @@ To install the Dart SDK:
 
     C:\> choco install dart-sdk
 
-MacOS
+## MacOS
 
 [Install Homebrew,](https://brew.sh/) and then run the following commands:
 
@@ -58,16 +58,16 @@ MacOS
     $ brew install dart
 
 
-Installing the Flutter SDK
+## Installing the Flutter SDK
 
 Download the following installation bundle to get the latest stable release of the [Flutter SDK](https://docs.flutter.dev/get-started/install?gclid=CjwKCAjwnZaVBhA6EiwAVVyv9Nw-BCl8IR4Cp3m3pcBfCorzCgj1FUAjarn1T6y-9LIAd76KQk3tOhoChQwQAvD_BwE&gclsrc=aw.ds)
 
 
-Editor
+## Editor
 
 Set up your favorite editor following this guide: [Editor](https://flutter.dev/docs/get-started/editor)
 
-Running Application
+# Running Application
 
 Got to project root and execute the following command in console to get the required dependencies:
 
@@ -82,13 +82,13 @@ or watch command in order to keep the sources code synced automatically:
     flutter packages pub run build_runner watch 
 
 
-Build and run
+## Build and run
 
 Use the command below to run the application on the emulator/simulator
 
     flutter run
 
-Packages
+## Packages
 
 Inside the lib/src folder the app is divided in different packages based on the feature.
 Inside of each package related to a specific feature you will find two packages:
@@ -117,7 +117,7 @@ The ApiProvider class is responsible for making the api calls in the backend to 
 The HiveRepository is responsible for fetching data from the local database  Hive.
 
 
-Changing environments
+## Changing environments
 
 To change the environment which the application access you need to go and change the file located in: lib/packages/http_client/lib/src/config/http_config.dart
 Inside you will find the const variables which represent the baseUrl of the apiEndpoint.
@@ -131,24 +131,24 @@ Ex:
 
 
 
-Logging in For the First Time
+## Logging in For the First Time
 
 In order to access the application you must first register as a student, and after confirming the email, you can log in to the application to access all its modules.
 
 
 
-Offline database
+## Offline database
 
 In Akademi.Al you can save videos and whatch them in offline mode. For that is used [HIVE](https://pub.dev/packages/hive) database.
 
-HIVE
+### HIVE
 
 Hive is an easy, fast, secure NoSQL database implementation for Flutter Applications. Hive is a lightweight and fast key-value database solution and is written in pure Dart. Hive is a dart package used in Flutter applications for storing data locally and manipulating the data on a targeted device.
 
 A database typically allows developers to store, access, search, update , query, and otherwise manipulate data in the database via a developer language or API. These types of operations are done within an application, in the background, typically hidden from end-users. Many applications need a database as part of their technology stack. The most typical database operations are CRUD: Create, Read, Update, Delete. 
 
 
-SUGGESTED PLUGINS
+## SUGGESTED PLUGINS
 
 If you are using AndroidStudio as editor we will suggest these plugins:
 
@@ -156,7 +156,7 @@ If you are using AndroidStudio as editor we will suggest these plugins:
 •	JsonToDart – Plugin quickly generates Dart Model classes from JSON text. It can find inner classes in nested JSON and create classes in single file
 
 
-Pull Requests
+## Pull Requests
 
 We welcome and encourage all pull requests. It usually will take me within 24-48 hours to respond to any issue or request. Here are some basic rules to follow to ensure timely addition of your request:
 1.	Match coding style (braces, spacing, etc.) This is best achieved using Reformat Code feature of Android Studio CMD+Option+L on Mac and CTRL + ALT + L on Linux + Windows .
@@ -169,6 +169,6 @@ We welcome and encourage all pull requests. It usually will take me within 24-48
 
 
 
-Troubleshooting
+## Troubleshooting
 
 If you run into a bug, please open an issue in the [issue tracker](https://github.com/openakademi/akademi_al/issues)
